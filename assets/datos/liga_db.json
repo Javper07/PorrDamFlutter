@@ -1,0 +1,9 @@
+{
+  "partidos": [
+    { "id": 1, "jornada": 1, "local": "Atlético Madrid", "visitante": "Real Madrid" },
+    { "id": 2, "jornada": 1, "local": "FC Barcelona", "visitante": "Villarreal CF" },
+    { "id": 3, "jornada": 1, "local": "Sevilla FC", "visitante": "Real Sociedad" },
+    { "id": 4, "jornada": 1, "local": "Betis", "visitante": "Valencia CF" },
+    { "id": 5, "jornada": 1, "local": "Athletic Club", "visitante": "Celta de Vigo" }
+  ]
+}
